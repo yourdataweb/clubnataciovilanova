@@ -1,10 +1,10 @@
 # CLUB NATACIÓ VILANOVA
 
-> Club esportiu a Av. de Francesc Macià, s/ n, Vilanova i la Geltrú. CLUB NATACIÓ VILANOVA, amb atenció directa i telèfon de contacte.
+> Club esportiu a Av. de Francesc Macià, s/ n, , Vilanova i la Geltrú. CLUB NATACIÓ VILANOVA, amb atenció directa i telèfon de contacte.
 
 Club esportiu · Vilanova i la Geltrú.
 
-CLUB NATACIÓ VILANOVA és club esportiu a Av. de Francesc Macià, s/ n, a Vilanova i la Geltrú.
+CLUB NATACIÓ VILANOVA és club esportiu a Av. de Francesc Macià, s/ n, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://clubnataciovilanova.vilanovailageltru.info/) — default
-- [Español](https://clubnataciovilanova.vilanovailageltru.info/es/)
-- [English](https://clubnataciovilanova.vilanovailageltru.info/en/)
+- [Català](https://club-natacio-vilanova.vilanovailageltru.info/) — default
+- [Español](https://club-natacio-vilanova.vilanovailageltru.info/es/)
+- [English](https://club-natacio-vilanova.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://clubnataciovilanova.vilanovailageltru.info
-- Sitemap: https://clubnataciovilanova.vilanovailageltru.info/sitemap.xml
+- Home: https://club-natacio-vilanova.vilanovailageltru.info
+- Sitemap: https://club-natacio-vilanova.vilanovailageltru.info/sitemap.xml
